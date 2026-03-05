@@ -14,6 +14,11 @@
           gcc
           SDL2
         ];
+
+        shellHook = ''
+          exec zsh
+        '';
       };
     };
 }
+
