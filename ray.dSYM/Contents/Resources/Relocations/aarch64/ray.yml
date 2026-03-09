@@ -1,0 +1,7 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     ray
+relocations:
+  - { offset: 0x1AF2, size: 0x8, addend: 0x0, symName: _app_running, symObjAddr: 0x198, symBinAddr: 0x100008000, symSize: 0x0 }
+  - { offset: 0x1B13, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x20, symBinAddr: 0x100003CE0, symSize: 0x178 }
+...
